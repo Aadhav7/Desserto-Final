@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/vendor",
+      "destination": "/index.html"
+    }
+  ]
+}
